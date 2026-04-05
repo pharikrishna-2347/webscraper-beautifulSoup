@@ -43,4 +43,5 @@ for num in range(1,11):
             
         d={'Name':name,'Rating(out of 5)':rating,'Type':ctype,'Locations':locations,'Highly Rated For':highly_rated_for,'Critically Rated For':critically_rated_for}
         df=pd.DataFrame(d)
-        final=pd.concat([final,df],ignore_index=True)
+        final = pd.concat([final, df], ignore_index=True)
+        final = final.drop_duplicates()
